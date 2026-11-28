@@ -7,31 +7,41 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Farah Chikhaoui</h1>
-        <p>Etudiante en Développement des Médias Numériques</p>
+    <header class="cv__entete">
         <img src="image.jpg" alt="Photo de profil de Farah Chikhaoui">
+        <div class="cv__bio">
+            <h1>Farah Chikhaoui</h1>
+            <p>Etudiante en Développement des Médias Numériques</p>
         <ul>
             <li><a href="mailto:chikhaouifarah01@gmail.com">chikhaouifarah01@gmail.com</a></li>
             <li><a href="tel:+212653611848">+212 653611848</a></li>
             <li>Oujda, Maroc</li>
         </ul>
+    </div>
     </header>
-    <main>
-        <section>
+    
+    <main class="cv__corps">
+        <section class="cv__section">
             <h2>profil</h2>
             <p>Etudiante passionnée par le développement web, l'intégration de médias Numériques et l'administration des systémes informatiques.</p>
             </section>
 
-            <section>
+            <section class="cv__section">
                 <h2>Formation</h2>
-                <ul>
-                    <li><strong>2026 - Présent :</strong> Bachelor en Technologie - Développement des Médias Numériques (EST Oujda)</li>
-                    <li><strong>2024 - 2026 :</strong> Diplome de Technicien Spécialisé en Réseaux informatiques</li>
-                </ul>
+
+                <article>
+                    <h3>Bachelor en Technologie - Développement des Médias Numériques (EST Oujda)</h3>
+                    <p><time datetime="2026-09">2026</time> - Présent</p>
+                </article>
+
+                <article>
+                    <h3>Diplome de Technicien Spécialisé en Réseaux informatiques</h3>
+                    <p><time datetime="2024-09">2024</time> - <time datetime="2026-06">2026</time>
+                </article>
+
             </section>
             
-            <section>
+            <section class="cv__section">
                 <h2>Compétences</h2>
                 <ul>
                     <li>Développement Web : HTml5, CSS3, JavaScript</li>

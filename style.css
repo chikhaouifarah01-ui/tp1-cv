@@ -1,0 +1,113 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --couleur-principale: #1e3a5f;
+    --couleur-accent: #2563eb;
+    --couleur-fond: #f8fafc;
+    --couleur-surface: #ffffff;
+    --couleur-texte: #1f2937;
+    --couleur-texte-secondaire: #4b5563;
+    --couleur-bordure: #f59e0b;
+
+    --espace-xs: 0.5rem;
+    --espace-sm: 0.75rem;
+    --espace-md: 1rem;
+    --espace-lg: 1.5rem;
+    --espace-xl: 2rem;
+
+    --rayon-sm: 0.375rem;
+    --rayon-md: 0.75rem;
+    --rayon-pill: 999rem;
+}
+
+.cv__entete {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-lg);
+    border: 0.0625rem solid var(--couleur-bordure);
+    border-radius: var(--rayon-md);
+    background-color: var(--couleur-surface);
+    padding: var(--espace-lg);
+}
+
+.competences__liste{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espace-xs);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.competences__item {
+    background-color: var(--couleur-surface);
+    color: var(--couleur-texte);
+    padding: var(--espace-xs) var(--espace-sm);
+    border-radius: var(--rayon-pill);
+}
+
+.competences__item--principale {
+    background-color: var(--couleur-principale);
+    color: var(--couleur-surface);
+}
+
+.cv {
+    max-width: 56rem;
+    margin-inline: auto;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    padding: var(--espace-md);
+}
+
+.cv__corps {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-lg);
+}
+
+.cv__section {
+    background-color: var(--couleur-surface);
+    border: 0.0625rem solid var(--couleur-bordure);
+    border-radius: var(--rayon-md);
+    padding: var(--espace-lg);
+}
+
+.cv__section h2 {
+    margin-top: 0;
+    margin-bottom: var(--espace-md);
+    color: var(--couleur-principale);
+    border-bottom: 0.125rem solid var(--couleur-bordure);
+    padding-bottom: 0.25rem;
+}
+@media (min-width: 768px) {
+    .cv__corps {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+}
+
+:focus-visible {
+    outline: 0.1875rem solid var(--couleur-accent);
+    outline-offset: 0.125rem;
+} 
+.cv__entete img {
+    width: 7rem;
+    height: 7rem;
+    object-fit: cover;
+    border-radius: var(--rayon-md);
+    flex-shrink: 0;
+}
+
+.cv__bio ul {
+    list-style: none;
+    padding: 0;
+    margin-top: var(--espace-xs);
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-xs);
+}
